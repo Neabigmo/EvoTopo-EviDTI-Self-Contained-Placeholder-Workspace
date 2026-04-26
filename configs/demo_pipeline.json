@@ -1,0 +1,11 @@
+{
+  "task_name": "demo_run",
+  "strategy": "random",
+  "fold": 1,
+  "epochs": 3,
+  "batch_size": 16,
+  "drug_count": 15,
+  "protein_count": 15,
+  "overwrite": true,
+  "progress": true
+}

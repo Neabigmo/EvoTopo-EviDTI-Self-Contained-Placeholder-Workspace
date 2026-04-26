@@ -1,0 +1,22 @@
+{
+  "feature_index_csv": "/root/autodl-tmp/data/features/evotopo_evidti/index/evotopo_evidti_feature_index.csv",
+  "ready_feature_index_csv": "/root/DTA/mapping/data_processing/task4_real_chain_20260426_evotopo_map/evotopo_evidti_ready_feature_index.csv",
+  "mapping_csv": "/root/DTA/mapping/data_processing/task4_real_chain_20260426_evotopo_map/evotopo_evidti_sample_mapping.csv",
+  "rows": 4842,
+  "unique_drugs": 4047,
+  "mgbert_built": 0,
+  "mgbert_skipped": 0,
+  "mgbert_failures": 0,
+  "allow_proxy_fallback": true,
+  "mapping_only": true,
+  "worker_budget": {
+    "requested_workers": 8,
+    "auto_requested": false,
+    "cpu_count": 128,
+    "cpu_budget_percent": 2400,
+    "cpu_thread_cap": 24,
+    "selected_workers": 8
+  },
+  "ready_rows": 1,
+  "missing_rows": 4841
+}

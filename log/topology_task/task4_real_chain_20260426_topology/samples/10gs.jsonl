@@ -1,0 +1,1 @@
+{"time": "2026-04-26 23:16:00", "run_id": "run_20260426_231558", "payload": {"sample_id": "10gs", "status": "success", "cache_output_hit": false, "cache_batch_hit": 0, "cache_batch_total": 3, "timing": {"batch_compute_sec": 0.9691, "sample_pack_sec": 1.107, "total_sec": 2.0761}, "errors": [], "transition_mode": "intra_receptor_pose_order", "compute_backend": "cpu"}}

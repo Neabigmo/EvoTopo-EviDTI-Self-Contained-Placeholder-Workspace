@@ -1,0 +1,17 @@
+data_root: /root/DTA/github/data/raw/task6_real_assets
+processed_root: /root/DTA/github/data/raw/task6_real_assets/samples
+output_root: /root/autodl-tmp/data/processed/topology_task_task6
+batch_cache_root: /root/autodl-tmp/data/processed/topology_task_task6/batch_cache
+sample_output_root: /root/autodl-tmp/data/processed/topology_task_task6/stage2_samples
+ph_cache_root: /root/autodl-tmp/data/processed/topology_task_task6/ph_cache
+mapping_csv: /root/DTA/map/multi_conf_pose_input_output_map.csv
+map_output_dir: /root/DTA/map
+log_root: /root/DTA/log/topology_task
+num_receptor_confs: 3
+batch_size_poses: 16
+protein_cutoff: 12.0
+alpha_fusion: 0.5
+workers: auto
+parallel_mode: process
+compute_backend: auto
+gpu_workers: 1

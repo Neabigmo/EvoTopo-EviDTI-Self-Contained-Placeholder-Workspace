@@ -1,0 +1,46 @@
+{
+  "mode": "batch",
+  "stats": {
+    "total": 1,
+    "success": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "parallel": {
+    "mode": "process",
+    "workers": 1,
+    "cpu_total": 128,
+    "compute_backend": "cpu"
+  },
+  "cache": {
+    "batch_cache_hit": 0,
+    "batch_cache_total": 3,
+    "batch_cache_hit_ratio": 0.0
+  },
+  "timing": {
+    "avg_total_sec": 2.0761,
+    "sum_total_sec": 2.0761
+  },
+  "shape_checks": {
+    "total": 1,
+    "ok": 1,
+    "failed": 0
+  },
+  "results": [
+    {
+      "sample_id": "10gs",
+      "status": "success",
+      "cache_output_hit": false,
+      "cache_batch_hit": 0,
+      "cache_batch_total": 3,
+      "timing": {
+        "batch_compute_sec": 0.9691,
+        "sample_pack_sec": 1.107,
+        "total_sec": 2.0761
+      },
+      "errors": [],
+      "transition_mode": "intra_receptor_pose_order",
+      "compute_backend": "cpu"
+    }
+  ]
+}

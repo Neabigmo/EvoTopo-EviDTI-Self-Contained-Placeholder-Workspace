@@ -1,0 +1,13 @@
+strategy,split,count,total,expected_count,expected_ratio,actual_ratio,ratio_abs_diff,count_match
+random,train,80,100,80,0.800000,0.800000,0.000000,1
+random,val,10,100,10,0.100000,0.100000,0.000000,1
+random,test,10,100,10,0.100000,0.100000,0.000000,1
+protein_cluster,train,80,100,80,0.800000,0.800000,0.000000,1
+protein_cluster,val,10,100,10,0.100000,0.100000,0.000000,1
+protein_cluster,test,10,100,10,0.100000,0.100000,0.000000,1
+ligand_scaffold,train,80,100,80,0.800000,0.800000,0.000000,1
+ligand_scaffold,val,10,100,10,0.100000,0.100000,0.000000,1
+ligand_scaffold,test,10,100,10,0.100000,0.100000,0.000000,1
+coldboth,train,80,100,80,0.800000,0.800000,0.000000,1
+coldboth,val,10,100,10,0.100000,0.100000,0.000000,1
+coldboth,test,10,100,10,0.100000,0.100000,0.000000,1

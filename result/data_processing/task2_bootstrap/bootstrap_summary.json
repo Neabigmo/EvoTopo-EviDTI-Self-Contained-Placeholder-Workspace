@@ -1,0 +1,25 @@
+{
+  "workspace_root": "/root/DTA/github",
+  "output_root": "/root/DTA/github",
+  "drug_count": 15,
+  "protein_count": 15,
+  "sample_count": 225,
+  "target_field": "delta_g",
+  "target_field_aliases": [
+    "delta_g",
+    "y",
+    "target",
+    "dg",
+    "Δg"
+  ],
+  "samples_csv": "/root/DTA/github/data/raw/placeholder_demo/samples.csv",
+  "drugs_csv": "/root/DTA/github/data/raw/placeholder_demo/drugs.csv",
+  "proteins_csv": "/root/DTA/github/data/raw/placeholder_demo/proteins.csv",
+  "backbone_path": "/root/DTA/github/data/interim/placeholder_demo/placeholder_backbone.pt",
+  "strategies": [
+    "random",
+    "protein_cluster",
+    "ligand_scaffold",
+    "coldboth"
+  ]
+}

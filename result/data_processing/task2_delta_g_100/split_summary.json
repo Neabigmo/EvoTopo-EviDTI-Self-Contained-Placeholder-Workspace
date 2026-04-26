@@ -1,0 +1,45 @@
+{
+  "split_root": "/root/DTA/github/data/processed/splits",
+  "fold": 1,
+  "sample_count": 100,
+  "delta_g_only": true,
+  "split_ratios": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "original_index_mapping_csv": "/root/DTA/github/mapping/data_processing/task2_delta_g_100/original_index_mapping.csv",
+  "ratio_validation_csv": "/root/DTA/github/result/data_processing/task2_delta_g_100/split_ratio_validation.csv",
+  "mode_difference_report_csv": "/root/DTA/github/report/data_processing/task2_delta_g_100/mode_difference_report.csv",
+  "mode_difference_report_md": "/root/DTA/github/report/data_processing/task2_delta_g_100/mode_difference_report.md",
+  "strategies": [
+    {
+      "strategy": "random",
+      "fold": 1,
+      "train_count": 80,
+      "val_count": 10,
+      "test_count": 10
+    },
+    {
+      "strategy": "protein_cluster",
+      "fold": 1,
+      "train_count": 80,
+      "val_count": 10,
+      "test_count": 10
+    },
+    {
+      "strategy": "ligand_scaffold",
+      "fold": 1,
+      "train_count": 80,
+      "val_count": 10,
+      "test_count": 10
+    },
+    {
+      "strategy": "coldboth",
+      "fold": 1,
+      "train_count": 80,
+      "val_count": 10,
+      "test_count": 10
+    }
+  ]
+}

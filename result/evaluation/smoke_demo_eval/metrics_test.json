@@ -1,0 +1,8 @@
+{
+  "strategy": "random",
+  "fold": 1,
+  "split": "test",
+  "mae": 0.06961564719676971,
+  "rmse": 0.08956863731145859,
+  "checkpoint": "H:\\2026try\\DTA_workspace_20260420\\DTA\\github\\checkpoints\\training\\smoke_demo_train\\best.pt"
+}

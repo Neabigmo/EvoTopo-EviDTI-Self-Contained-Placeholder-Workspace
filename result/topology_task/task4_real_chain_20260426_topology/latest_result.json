@@ -1,0 +1,87 @@
+{
+  "task_name": "task4_real_chain_20260426_topology",
+  "topology_command": "run",
+  "artifacts": {
+    "log": "/root/DTA/log/topology_task/task4_real_chain_20260426_topology",
+    "report": "/root/DTA/report/topology_task/task4_real_chain_20260426_topology",
+    "result": "/root/DTA/result/topology_task/task4_real_chain_20260426_topology",
+    "tensorboard": "/root/DTA/tensorboard/topology_task/task4_real_chain_20260426_topology",
+    "checkpoints": "/root/autodl-tmp/data/checkpoints/topology_task/task4_real_chain_20260426_topology",
+    "mapping": "/root/DTA/mapping/topology_task/task4_real_chain_20260426_topology"
+  },
+  "history": {
+    "root": "/root/DTA/result/topology_task",
+    "merged_json": "/root/DTA/result/topology_task/task4_real_chain_20260426_topology/history_merged.json",
+    "merged_markdown": "/root/DTA/report/topology_task/task4_real_chain_20260426_topology/history_merged.md",
+    "samples_total": 19037
+  },
+  "mapping_archive": {
+    "csv": "/root/DTA/mapping/topology_task/task4_real_chain_20260426_topology/topology_task_input_output_map.csv",
+    "json": "/root/DTA/mapping/topology_task/task4_real_chain_20260426_topology/topology_task_input_output_map.json"
+  },
+  "payload": {
+    "mode": "batch",
+    "stats": {
+      "total": 1,
+      "success": 1,
+      "failed": 0,
+      "skipped": 0
+    },
+    "parallel": {
+      "mode": "process",
+      "workers": 1,
+      "cpu_total": 128,
+      "compute_backend": "cpu"
+    },
+    "cache": {
+      "batch_cache_hit": 0,
+      "batch_cache_total": 3,
+      "batch_cache_hit_ratio": 0.0
+    },
+    "timing": {
+      "avg_total_sec": 2.0761,
+      "sum_total_sec": 2.0761
+    },
+    "shape_checks": {
+      "total": 1,
+      "ok": 1,
+      "failed": 0
+    },
+    "results": [
+      {
+        "sample_id": "10gs",
+        "status": "success",
+        "cache_output_hit": false,
+        "cache_batch_hit": 0,
+        "cache_batch_total": 3,
+        "timing": {
+          "batch_compute_sec": 0.9691,
+          "sample_pack_sec": 1.107,
+          "total_sec": 2.0761
+        },
+        "errors": [],
+        "transition_mode": "intra_receptor_pose_order",
+        "compute_backend": "cpu"
+      }
+    ],
+    "summary_file": "/root/DTA/log/topology_task/task4_real_chain_20260426_topology/summary/run_20260426_231558.json"
+  },
+  "result_file": "/root/DTA/result/topology_task/task4_real_chain_20260426_topology/run_result.json",
+  "report_file": "/root/DTA/report/topology_task/task4_real_chain_20260426_topology/task_report.md",
+  "archive_files": {
+    "result_json": "/root/DTA/result/topology_task/task4_real_chain_20260426_topology/run_result.json",
+    "latest_result_json": "/root/DTA/result/topology_task/task4_real_chain_20260426_topology/latest_result.json",
+    "report_markdown": "/root/DTA/report/topology_task/task4_real_chain_20260426_topology/task_report.md",
+    "mapping_csv": "/root/DTA/mapping/topology_task/task4_real_chain_20260426_topology/topology_task_input_output_map.csv",
+    "mapping_json": "/root/DTA/mapping/topology_task/task4_real_chain_20260426_topology/topology_task_input_output_map.json",
+    "mapping_readme": "/root/DTA/mapping/topology_task/task4_real_chain_20260426_topology/README.md"
+  },
+  "archive_checks": {
+    "log_dir_exists": true,
+    "result_dir_exists": true,
+    "report_dir_exists": true,
+    "mapping_dir_exists": true,
+    "all_artifact_dirs_exist": true,
+    "mapping_archive_available": true
+  }
+}

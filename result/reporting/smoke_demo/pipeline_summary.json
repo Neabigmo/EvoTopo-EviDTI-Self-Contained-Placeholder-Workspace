@@ -1,0 +1,85 @@
+{
+  "task_name": "smoke_demo",
+  "strategy": "random",
+  "fold": 1,
+  "bootstrap": {
+    "drug_count": 15,
+    "protein_count": 15,
+    "sample_count": 225,
+    "samples_csv": "H:\\2026try\\DTA_workspace_20260420\\DTA\\github\\data\\raw\\placeholder_demo\\samples.csv",
+    "drugs_csv": "H:\\2026try\\DTA_workspace_20260420\\DTA\\github\\data\\raw\\placeholder_demo\\drugs.csv",
+    "proteins_csv": "H:\\2026try\\DTA_workspace_20260420\\DTA\\github\\data\\raw\\placeholder_demo\\proteins.csv",
+    "backbone_path": "H:\\2026try\\DTA_workspace_20260420\\DTA\\github\\data\\interim\\placeholder_demo\\placeholder_backbone.pt",
+    "strategies": [
+      "random",
+      "cold_prot",
+      "ligand",
+      "both"
+    ]
+  },
+  "splits": {
+    "split_root": "H:\\2026try\\DTA_workspace_20260420\\DTA\\github\\data\\processed\\splits",
+    "fold": 1,
+    "strategies": [
+      {
+        "strategy": "random",
+        "fold": 1,
+        "train_count": 157,
+        "val_count": 33,
+        "test_count": 35
+      },
+      {
+        "strategy": "cold_prot",
+        "fold": 1,
+        "train_count": 150,
+        "val_count": 30,
+        "test_count": 45
+      },
+      {
+        "strategy": "ligand",
+        "fold": 1,
+        "train_count": 150,
+        "val_count": 30,
+        "test_count": 45
+      },
+      {
+        "strategy": "both",
+        "fold": 1,
+        "train_count": 100,
+        "val_count": 4,
+        "test_count": 9
+      }
+    ]
+  },
+  "features": {
+    "feature_index_csv": "H:\\2026try\\DTA_workspace_20260420\\DTA\\github\\data\\processed\\features\\index\\feature_index.csv",
+    "feature_file_count": 225,
+    "feature_index_row_count": 788
+  },
+  "train": {
+    "strategy": "random",
+    "fold": 1,
+    "epochs": 2,
+    "best_val_rmse": 0.10789430141448975,
+    "val_mae": 0.08399716019630432,
+    "val_rmse": 0.10789430141448975,
+    "test_mae": 0.06961564719676971,
+    "test_rmse": 0.08956863731145859,
+    "checkpoint": "H:\\2026try\\DTA_workspace_20260420\\DTA\\github\\checkpoints\\training\\smoke_demo_train\\best.pt"
+  },
+  "evaluation": {
+    "strategy": "random",
+    "fold": 1,
+    "split": "test",
+    "mae": 0.06961564719676971,
+    "rmse": 0.08956863731145859,
+    "checkpoint": "H:\\2026try\\DTA_workspace_20260420\\DTA\\github\\checkpoints\\training\\smoke_demo_train\\best.pt"
+  },
+  "inference": {
+    "checkpoint": "H:\\2026try\\DTA_workspace_20260420\\DTA\\github\\checkpoints\\training\\smoke_demo_train\\best.pt",
+    "strategy": "random",
+    "fold": 1,
+    "split": "test",
+    "prediction_count": 35
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "task_name": "task4_real_chain_20260426_summary",
+  "topology_command": "summary",
+  "artifacts": {
+    "log": "/root/DTA/log/topology_task/task4_real_chain_20260426_summary",
+    "report": "/root/DTA/report/topology_task/task4_real_chain_20260426_summary",
+    "result": "/root/DTA/result/topology_task/task4_real_chain_20260426_summary",
+    "tensorboard": "/root/DTA/tensorboard/topology_task/task4_real_chain_20260426_summary",
+    "checkpoints": "/root/autodl-tmp/data/checkpoints/topology_task/task4_real_chain_20260426_summary",
+    "mapping": "/root/DTA/mapping/topology_task/task4_real_chain_20260426_summary"
+  },
+  "history": {
+    "root": "/root/DTA/result/topology_task",
+    "merged_json": "/root/DTA/result/topology_task/task4_real_chain_20260426_summary/history_merged.json",
+    "merged_markdown": "/root/DTA/report/topology_task/task4_real_chain_20260426_summary/history_merged.md",
+    "samples_total": 19037
+  },
+  "mapping_archive": {
+    "csv": "/root/DTA/mapping/topology_task/task4_real_chain_20260426_summary/topology_task_input_output_map.csv",
+    "json": "/root/DTA/mapping/topology_task/task4_real_chain_20260426_summary/topology_task_input_output_map.json"
+  },
+  "payload": {
+    "sample_id": "10gs",
+    "npz": "/root/autodl-tmp/data/processed/topology_task/stage2_samples/10gs.npz",
+    "graph": "/root/autodl-tmp/data/processed/topology_task/stage2_samples/10gs.graph.pkl",
+    "pair": "/root/autodl-tmp/data/processed/topology_task/stage2_samples/10gs.pair.npz",
+    "token": "/root/autodl-tmp/data/processed/topology_task/stage2_samples/10gs.token.npz",
+    "meta": "/root/autodl-tmp/data/processed/topology_task/stage2_samples/10gs.meta.json",
+    "shape": {
+      "T_grid": [
+        3,
+        16,
+        40,
+        11,
+        10
+      ],
+      "rho_grid": [
+        3,
+        15,
+        40,
+        11
+      ],
+      "rhoLambda_grid": [
+        3,
+        15,
+        40,
+        11
+      ],
+      "rhoW_grid": [
+        3,
+        15,
+        40,
+        11
+      ],
+      "rhoBar": [
+        40,
+        11
+      ],
+      "z_grid_raw": [
+        3,
+        16,
+        40,
+        11,
+        10
+      ],
+      "static_grid_raw": [
+        3,
+        16,
+        40,
+        11,
+        10
+      ],
+      "eigP_grid": [
+        3,
+        16,
+        40,
+        11,
+        8
+      ],
+      "eigL_grid": [
+        3,
+        16,
+        40,
+        11,
+        8
+      ],
+      "pose_scalar_features": [
+        3,
+        16,
+        12
+      ],
+      "ph_h0_vec": [
+        3,
+        16,
+        8
+      ],
+      "ph_h1_vec": [
+        3,
+        16,
+        8
+      ],
+      "pose_rmsd_to_crystal": [
+        3,
+        16
+      ],
+      "ifp_similarity_to_crystal": [
+        3,
+        16
+      ],
+      "contact_recovery": [
+        3,
+        16
+      ],
+      "good_pose_label": [
+        3,
+        16
+      ],
+      "static_feature_grid": [
+        3,
+        16,
+        40,
+        11,
+        10
+      ],
+      "pose_rmsd_pair": [
+        3,
+        16,
+        16
+      ],
+      "latent_topology_distance": [
+        3,
+        16,
+        16
+      ],
+      "docking_score_gap": [
+        3,
+        16,
+        16
+      ],
+      "ifp_similarity_pair": [
+        3,
+        16,
+        16
+      ],
+      "smiles_token_ids": [
+        100
+      ],
+      "protein_token_ids": [
+        1000
+      ],
+      "smiles_token_length": 81,
+      "protein_token_length": 416
+    },
+    "fields": {
+      "npz": [
+        "T_grid",
+        "rho_grid",
+        "rhoLambda_grid",
+        "rhoW_grid",
+        "rhoBar",
+        "z_grid_raw",
+        "static_grid_raw",
+        "eigP_grid",
+        "eigL_grid",
+        "pose_scalar_features",
+        "ph_h0_vec",
+        "ph_h1_vec",
+        "pose_rmsd_to_crystal",
+        "ifp_similarity_to_crystal",
+        "contact_recovery",
+        "good_pose_label",
+        "static_feature_grid"
+      ],
+      "pair_npz": [
+        "pose_rmsd_pair",
+        "latent_topology_distance",
+        "docking_score_gap",
+        "ifp_similarity_pair"
+      ],
+      "token_npz": [
+        "smiles_token_ids",
+        "protein_token_ids",
+        "smiles_token_length",
+        "protein_token_length"
+      ]
+    },
+    "transition_mode": "intra_receptor_pose_order"
+  },
+  "result_file": "/root/DTA/result/topology_task/task4_real_chain_20260426_summary/summary_result.json",
+  "report_file": "/root/DTA/report/topology_task/task4_real_chain_20260426_summary/task_report.md",
+  "archive_files": {
+    "result_json": "/root/DTA/result/topology_task/task4_real_chain_20260426_summary/summary_result.json",
+    "latest_result_json": "/root/DTA/result/topology_task/task4_real_chain_20260426_summary/latest_result.json",
+    "report_markdown": "/root/DTA/report/topology_task/task4_real_chain_20260426_summary/task_report.md",
+    "mapping_csv": "/root/DTA/mapping/topology_task/task4_real_chain_20260426_summary/topology_task_input_output_map.csv",
+    "mapping_json": "/root/DTA/mapping/topology_task/task4_real_chain_20260426_summary/topology_task_input_output_map.json",
+    "mapping_readme": "/root/DTA/mapping/topology_task/task4_real_chain_20260426_summary/README.md"
+  },
+  "archive_checks": {
+    "log_dir_exists": true,
+    "result_dir_exists": true,
+    "report_dir_exists": true,
+    "mapping_dir_exists": true,
+    "all_artifact_dirs_exist": true,
+    "mapping_archive_available": true
+  }
+}

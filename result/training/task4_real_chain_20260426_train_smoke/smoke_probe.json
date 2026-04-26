@@ -1,0 +1,11 @@
+{
+  "smoke_loss": 9.670512199401855,
+  "aux_supervision": {
+    "pose_supervision_valid_ratio": 1.0,
+    "ifp_supervision_valid_ratio": 1.0,
+    "contact_supervision_valid_ratio": 1.0,
+    "rmsd_supervision_valid_ratio": 1.0,
+    "interaction_supervision_valid_ratio": 1.0,
+    "interaction_active_terms": 3.0
+  }
+}

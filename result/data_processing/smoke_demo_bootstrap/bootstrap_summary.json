@@ -1,0 +1,15 @@
+{
+  "drug_count": 15,
+  "protein_count": 15,
+  "sample_count": 225,
+  "samples_csv": "H:\\2026try\\DTA_workspace_20260420\\DTA\\github\\data\\raw\\placeholder_demo\\samples.csv",
+  "drugs_csv": "H:\\2026try\\DTA_workspace_20260420\\DTA\\github\\data\\raw\\placeholder_demo\\drugs.csv",
+  "proteins_csv": "H:\\2026try\\DTA_workspace_20260420\\DTA\\github\\data\\raw\\placeholder_demo\\proteins.csv",
+  "backbone_path": "H:\\2026try\\DTA_workspace_20260420\\DTA\\github\\data\\interim\\placeholder_demo\\placeholder_backbone.pt",
+  "strategies": [
+    "random",
+    "cold_prot",
+    "ligand",
+    "both"
+  ]
+}

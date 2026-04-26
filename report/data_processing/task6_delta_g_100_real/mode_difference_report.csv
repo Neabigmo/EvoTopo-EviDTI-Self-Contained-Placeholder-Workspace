@@ -1,0 +1,7 @@
+strategy_left,strategy_right,shared_sample_count,same_split_count,different_split_count,agreement_rate,train_jaccard,val_jaccard,test_jaccard
+random,protein_cluster,100,68,32,0.680000,0.000000,0.000000,0.000000
+random,ligand_scaffold,100,65,35,0.650000,0.000000,0.000000,0.000000
+random,coldboth,100,68,32,0.680000,0.000000,0.000000,0.000000
+protein_cluster,ligand_scaffold,100,63,37,0.630000,0.000000,0.000000,0.000000
+protein_cluster,coldboth,100,63,37,0.630000,0.000000,0.000000,0.000000
+ligand_scaffold,coldboth,100,68,32,0.680000,0.000000,0.000000,0.000000
